@@ -1,6 +1,7 @@
 ## Theme Features
+A simple material design theme. It has customizations but is limited in numbers. 
 
-## Customization
+## Usage
 
 ### Basic
 
@@ -32,12 +33,29 @@
                 .check());
 ```
 
+## Customizations
+
+
+- `.setTheme()`	- For selecting Theme. If not set then it'll choose the DEFAULT Theme.
+- `.setTitle()` -  For Changing the Title.
+- `.setAppIcon()` - For Changing the App Icon.
+- `.setPositiveLabel()` - For Changing the Positive Button Text.
+- `.setNegativeLabel()` - For Changing the Negative Button Text.
+- `.setBackgroundColor()` -  For Changing the Background Color.
+- `.setPrimaryColor()` -  For Changing the Primary Color (Color of Title, Latest Version and Positive Button Background).
+- `.setSecondaryColor()` -  For Changing the Secondary Color (Color of Your Version, Negative Button Text).
+- `.setPositiveTextColor()` -  For Changing the Positive Text Color.
+- `.setNegativeButtonColor()` - For Changing the Negative Button Color.
+- `.shouldCheckAfterLaunch()` -  After how many launch, the library will recheck for update. If not set it will check in every launch.
+- `.setCancelable()` -  For Setting the dialog to be cancelable if touch outside the dialog.
+- `.check()` - Start Checking. IT MUST BE CALLED.
+
 
 ## Attributes
 
 | Keyword | Type | Values | Description | 
 |---------|------|--------|-------------|
-| `setTheme` | String | SIMPLE, DEFAULT, ADVANCED | Select From Prebuilt Theme |
+| `setTheme` | String | SIMPLE | Select From Prebuilt Theme |
 | `setAppIcon` | Drawable | R.drawable, R.mipmap | Dialog Top Icon |
 | `setTitle` | String | Any Text | Dialog Title |
 | `setPositiveLabel` | String | Any Text | Positive Button Text |
